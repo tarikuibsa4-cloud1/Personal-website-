@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/storage/*
+!/storage/.gitkeep
+/uploads/*
+!/uploads/.gitkeep
+*.log
